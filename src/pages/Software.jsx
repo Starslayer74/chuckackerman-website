@@ -52,7 +52,7 @@ export default function Software() {
               Sign in with Google to sync everything to the cloud and invite up to 10 people with a single-use invite code. Give family Can edit access, a sitter Can log doses, or View only. Change anyone's access or remove them anytime. Reminders sync across every phone in the household until someone logs the dose.
             </p>
             <p>
-              Free to try. Unlock Premium local use forever for $6.99, or Share with others forever for $9.99 (includes Premium). Invited caregivers pay nothing.
+              Free to try. Go Premium for local use forever at $6.99, or add Sharing for $9.99 (includes Premium). Invited caregivers pay nothing.
             </p>
           </div>
         </div>
@@ -103,7 +103,7 @@ export default function Software() {
               Sign in with Google from the Sharing menu to sync your plan to the cloud and collaborate with up to 10 invited people using a single-use invite code. Assign Can edit or View only access, and adjust roles or stop sharing anytime. Invited members pay nothing, and their own local wedding plan stays untouched.
             </p>
             <p>
-              Free to try. Unlock Premium local use forever for $4.99, add Sharing for $6.99 (includes Premium). Invited planners pay nothing. Users also receive an exclusive discount code for custom invitations and thank you cards through our Blueprint Kit Etsy shop.
+              Free to try. Go Premium for local use forever at $4.99, or add Sharing for $6.99 (includes Premium). Invited planners pay nothing. Users also get an exclusive discount code for custom invitations and thank-you cards through our Blueprint Kit Etsy shop.
             </p>
           </div>
         </div>
